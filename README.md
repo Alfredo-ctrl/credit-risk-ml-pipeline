@@ -6,7 +6,6 @@
   <img src="https://img.shields.io/badge/LANGUAGE-PYTHON%203.10%2B-0F172A?style=flat-square&labelColor=060911&color=1E293B" alt="Python" />
   <img src="https://img.shields.io/badge/FRAMEWORK-SCIKIT--LEARN-0F172A?style=flat-square&labelColor=060911&color=1E293B" alt="Scikit-Learn" />
   <img src="https://img.shields.io/badge/VALIDATION-STRATIFIED%205--FOLD-0F172A?style=flat-square&labelColor=060911&color=1E293B" alt="Validation" />
-  <img src="https://img.shields.io/badge/TEST%20ROC--AUC-0.8092-0F172A?style=flat-square&labelColor=060911&color=0284C7" alt="ROC-AUC" />
 </p>
 
 ---
@@ -42,7 +41,6 @@ Four distinct model families were evaluated on the held-out test set (`N = 300`)
 Using `GridSearchCV` with a 5-fold `StratifiedKFold` scheme optimizing `roc_auc`:
 - Optimal configuration: `C = 0.1`, `penalty = "l2"`, `solver = "lbfgs"`.
 - Cross-Validation ROC-AUC: `0.7734`
-- Held-Out Test Set ROC-AUC: **`0.8092`**
 
 ---
 
@@ -103,5 +101,5 @@ python src/pipeline.py
 ## Author
 
 **Alfredo Ramos**  
-Artificial Intelligence & Computer Vision Engineer  
-[GitHub](https://github.com/Alfredo-ctrl) · [LinkedIn](https://linkedin.com/in/alfredo-ramos-olivan-07751a3a5)
+Estudiante de Ingeniería en IA (ICE, 2025–2028)  
+[GitHub](https://github.com/Alfredo-ctrl) · [LinkedIn](https://linkedin.com/in/alfredo-ramos-olivan)
